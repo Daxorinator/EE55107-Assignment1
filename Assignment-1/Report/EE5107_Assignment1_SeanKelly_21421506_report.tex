@@ -1,0 +1,68 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{listings}
+
+\lstdefinestyle{matlabstyle}{
+    language=MATLAB,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{gray},
+    stringstyle=\color{teal},
+    showstringspaces=false,
+    frame=single
+}
+
+\lstset{style=matlabstyle}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\title{The Impact of Noise on Pan-Tompkins QRS Detection Performance}
+\author{
+\IEEEauthorblockN{Seán Kelly}
+\IEEEauthorblockA{\textit{1MECE1} \\
+\textit{University Of Galway}\\
+Galway, Ireland \\
+s.kelly178@universityofgalway.ie}
+}
+
+\maketitle
+
+\begin{abstract}
+This paper analyses the impact of baseline wander noise on the detection of the QRS Complex in ECG signals using the Pan-Tompkins algorithm under varying amounts of noise. Also investigated is the performance of an FIR Notch Filter at removing baseline wander, assessed as the QRS detection performance at different cut-off frequencies. 
+\end{abstract}
+
+\begin{IEEEkeywords}
+QRS Detection, Pan-Tompkins Algorithm, ECG Signal Processing, FIR Filters, Baseline Wander
+\end{IEEEkeywords}
+
+\section{Introduction}
+Lorem Ipsum
+
+\section{Test Conditions}
+Lorem Ipsum
+
+\section{Results}
+Lorem Ipsum
+
+% \begin{figure}[h]
+% 	\centering
+% 	\includegraphics[width=0.9\columnwidth]{media/example.png}
+% 	\caption{Example}
+% 	\label{fig:example}
+% \end{figure}
+
+\section{Discussion \& Conclusion}
+Lorem Ipsum
+% \bibliographystyle{IEEEtran}
+% \bibliography{references}
+
+\end{document}
