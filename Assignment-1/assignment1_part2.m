@@ -86,7 +86,7 @@ for k = 1:num_r
         ecg_noisy = ecg + scale_factor * bw;
 
         % Apply DC notch filter to remove baseline wander
-        ecg_filtered = filter(b_notch, a_notch, ecg_noisy);
+        ecg_filtered = filtfilt(b_notch, a_notch, ecg_noisy);
 
         % Run Pan-Tompkins QRS detection
         [~, qrs_i_raw, ~] = pan_tompkin2(ecg_filtered, fs, 0);

@@ -113,11 +113,8 @@ end
 snr_plot = snr_values(2:end);
 sens_plot = sensitivity_results(2:end);
 prec_plot = precision_results(2:end);
-der_plot = DER_results(2:end);
 
 figure('Name', 'QRS Detection Performance vs SNR (Baseline Wander)', 'Position', [100 100 900 500]);
-
-subplot(2,1,1);
 plot(snr_plot, sens_plot, 'b-o', 'LineWidth', 1.5, 'MarkerFaceColor', 'b');
 hold on;
 plot(snr_plot, prec_plot, 'r-s', 'LineWidth', 1.5, 'MarkerFaceColor', 'r');
@@ -126,14 +123,6 @@ xlabel('SNR (dB)');
 ylabel('Performance (%)');
 title('Sensitivity and Precision vs SNR');
 legend('Sensitivity', 'Precision', 'Location', 'northeast');
-set(gca, 'XDir', 'reverse');
-
-subplot(2,1,2);
-plot(snr_plot, der_plot, 'k-^', 'LineWidth', 1.5, 'MarkerFaceColor', 'k');
-grid on;
-xlabel('SNR (dB)');
-ylabel('DER (%)');
-title('Detection Error Rate vs SNR');
 set(gca, 'XDir', 'reverse');
 
 sgtitle('QRS Detection Performance with Baseline Wander Noise');
